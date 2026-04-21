@@ -1,0 +1,201 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1800" width="1200" height="1800">
+  <defs>
+    <linearGradient id="headerGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E3A5F"/>
+      <stop offset="100%" stop-color="#0F7B6C"/>
+    </linearGradient>
+    <linearGradient id="cardAccent" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C9B037" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#C9B037" stop-opacity="0.04"/>
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="5"/>
+      <feOffset dx="0" dy="3" result="offset"/>
+      <feFlood flood-color="#1E3A5F" flood-opacity="0.10"/>
+      <feComposite in2="offset" operator="in"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="1800" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1200" height="250" fill="url(#headerGradient)"/>
+  <rect x="60" y="230" width="1080" height="20" fill="#C9B037" fill-opacity="0.85"/>
+
+  <text x="600" y="95" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="62" font-weight="700" fill="#FFFFFF">
+    PhononBench：晶体声子谱分钟级快速计算平台
+  </text>
+  <text x="600" y="145" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="28" fill="#E8F1FA">
+    A Large-Scale Benchmark for Dynamical Stability of AI-Generated Crystals
+  </text>
+  <text x="600" y="192" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="24" fill="#FFFFFF">
+    韩小琪，高泽峰*，李文考，郭朋杰，卢仲毅* ｜ 中国人民大学物理学院
+  </text>
+
+  <image href="../images/PhononBench___p1_2.png" x="72" y="24" width="94" height="74" preserveAspectRatio="xMidYMid meet"/>
+
+  <!-- Left column -->
+  <rect x="60" y="290" width="340" height="500" rx="14" fill="#F4F7FB" stroke="#D6DEE8" filter="url(#softShadow)"/>
+  <rect x="60" y="290" width="340" height="52" rx="14" fill="url(#cardAccent)"/>
+  <use data-icon="chunk/book-open" x="78" y="306" width="26" height="26" fill="#1E3A5F"/>
+  <text x="114" y="328" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="29" font-weight="700" fill="#1E3A5F">研究背景与摘要</text>
+  <text x="80" y="376" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="21" fill="#1A1A1A">
+    <tspan x="80" dy="0">现有晶体生成评估体系主要采用 S.U.N.</tspan>
+    <tspan x="80" dy="34">框架，其中“稳定性”通常基于热力学判据，</tspan>
+    <tspan x="80" dy="34">难以保证动力学稳定。PhononBench 使用具备</tspan>
+    <tspan x="80" dy="34">DFT 精度的 MatterSim 原子间势，对 133,838</tspan>
+    <tspan x="80" dy="34">个 AI 生成结构开展高通量声子计算，建立</tspan>
+    <tspan x="80" dy="34">首个面向生成晶体动力学稳定性的大规模基准。</tspan>
+  </text>
+  <rect x="80" y="640" width="300" height="130" rx="10" fill="#FFFFFF" stroke="#D6DEE8"/>
+  <text x="100" y="676" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" fill="#4B5563">核心结论</text>
+  <text x="100" y="708" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#C62828">平均稳定率仅 32.15%</text>
+  <text x="100" y="738" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" fill="#4B5563">最佳模型 MatterGen 仅 45.05%</text>
+
+  <rect x="60" y="810" width="340" height="430" rx="14" fill="#F4F7FB" stroke="#D6DEE8" filter="url(#softShadow)"/>
+  <rect x="60" y="810" width="340" height="52" rx="14" fill="url(#cardAccent)"/>
+  <use data-icon="chunk/bolt" x="78" y="826" width="26" height="26" fill="#0F7B6C"/>
+  <text x="114" y="847" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="29" font-weight="700" fill="#1E3A5F">PhononBench平台</text>
+  <image href="../images/PhononBench___p1_3.png" x="80" y="878" width="300" height="160" preserveAspectRatio="xMidYMid meet"/>
+  <text x="80" y="1080" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" fill="#1A1A1A">
+    <tspan x="80" dy="0">• Web 自动化流程：上传 CIF 即可计算</tspan>
+    <tspan x="80" dy="32">• 约 2 分钟返回声子色散与力常数矩阵</tspan>
+    <tspan x="80" dy="32">• 累计调用 8000+，覆盖 200+ 高校科研单位</tspan>
+    <tspan x="80" dy="32">• 支持开放数据与复现实验流程</tspan>
+  </text>
+
+  <rect x="60" y="1260" width="340" height="460" rx="14" fill="#F4F7FB" stroke="#D6DEE8" filter="url(#softShadow)"/>
+  <rect x="60" y="1260" width="340" height="52" rx="14" fill="url(#cardAccent)"/>
+  <use data-icon="chunk/users" x="78" y="1276" width="26" height="26" fill="#1E3A5F"/>
+  <text x="114" y="1298" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="29" font-weight="700" fill="#1E3A5F">团队与联系</text>
+  <text x="80" y="1346" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" fill="#1A1A1A">
+    <tspan x="80" dy="0">联系人：韩小琪</tspan>
+    <tspan x="80" dy="32">电话：18586147404</tspan>
+    <tspan x="80" dy="32">邮箱：hanxiaoqi@ruc.edu.cn</tspan>
+    <tspan x="80" dy="32">单位：中国人民大学物理学院</tspan>
+    <tspan x="80" dy="40">平台：phononbench.cn</tspan>
+  </text>
+  <rect x="80" y="1512" width="300" height="188" rx="10" fill="#FFFFFF" stroke="#D6DEE8"/>
+  <text x="100" y="1546" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="19" fill="#4B5563">开放资源</text>
+  <text x="100" y="1578" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="19" fill="#1A1A1A">• 数据集与计算结果已开源</text>
+  <text x="100" y="1608" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="19" fill="#1A1A1A">• 支持高通量批量评估与复现</text>
+  <text x="100" y="1638" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="19" fill="#1A1A1A">• 持续更新模型基准榜单</text>
+
+  <!-- Middle column -->
+  <rect x="430" y="290" width="340" height="420" rx="14" fill="#F4F7FB" stroke="#D6DEE8" filter="url(#softShadow)"/>
+  <rect x="430" y="290" width="340" height="52" rx="14" fill="url(#cardAccent)"/>
+  <use data-icon="chunk/chart-bar" x="448" y="306" width="26" height="26" fill="#1E3A5F"/>
+  <text x="484" y="328" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="29" font-weight="700" fill="#1E3A5F">关键指标（KPI）</text>
+
+  <rect x="450" y="358" width="150" height="150" rx="10" fill="#FFFFFF" stroke="#D6DEE8"/>
+  <use data-icon="chunk/database" x="462" y="372" width="22" height="22" fill="#0F7B6C"/>
+  <text x="492" y="389" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#4B5563">生成结构</text>
+  <text x="525" y="448" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="37" font-weight="700" fill="#1E3A5F">133,838</text>
+
+  <rect x="610" y="358" width="140" height="150" rx="10" fill="#FFFFFF" stroke="#D6DEE8"/>
+  <use data-icon="chunk/circle-checkmark" x="622" y="372" width="22" height="22" fill="#2E7D32"/>
+  <text x="650" y="389" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#4B5563">成功弛豫</text>
+  <text x="680" y="448" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="34" font-weight="700" fill="#1E3A5F">108,843</text>
+
+  <rect x="450" y="522" width="150" height="168" rx="10" fill="#FFFFFF" stroke="#D6DEE8"/>
+  <use data-icon="chunk/target" x="462" y="536" width="22" height="22" fill="#C62828"/>
+  <text x="492" y="553" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#4B5563">平均稳定率</text>
+  <text x="525" y="614" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="40" font-weight="700" fill="#C62828">32.15%</text>
+
+  <rect x="610" y="522" width="140" height="168" rx="10" fill="#FFFFFF" stroke="#D6DEE8"/>
+  <use data-icon="chunk/shield-check" x="622" y="536" width="22" height="22" fill="#0F7B6C"/>
+  <text x="650" y="553" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#4B5563">最佳模型</text>
+  <text x="680" y="604" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="24" font-weight="700" fill="#1E3A5F">MatterGen</text>
+  <text x="680" y="640" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="34" font-weight="700" fill="#0F7B6C">45.05%</text>
+
+  <rect x="430" y="730" width="340" height="280" rx="14" fill="#F4F7FB" stroke="#D6DEE8" filter="url(#softShadow)"/>
+  <rect x="430" y="730" width="340" height="52" rx="14" fill="url(#cardAccent)"/>
+  <text x="450" y="764" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="29" font-weight="700" fill="#1E3A5F">评估流程</text>
+  <rect x="450" y="804" width="70" height="58" rx="8" fill="#1E3A5F"/>
+  <text x="485" y="838" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="17" fill="#FFFFFF">生成</text>
+  <rect x="540" y="804" width="70" height="58" rx="8" fill="#0F7B6C"/>
+  <text x="575" y="838" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="17" fill="#FFFFFF">弛豫</text>
+  <rect x="630" y="804" width="70" height="58" rx="8" fill="#1E3A5F"/>
+  <text x="665" y="838" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="17" fill="#FFFFFF">声子</text>
+  <rect x="450" y="886" width="70" height="58" rx="8" fill="#0F7B6C"/>
+  <text x="485" y="920" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="17" fill="#FFFFFF">筛选</text>
+  <rect x="540" y="886" width="70" height="58" rx="8" fill="#1E3A5F"/>
+  <text x="575" y="920" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="17" fill="#FFFFFF">分析</text>
+  <rect x="630" y="886" width="120" height="58" rx="8" fill="#C9B037"/>
+  <text x="690" y="920" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="17" fill="#1E3A5F" font-weight="700">平台发布</text>
+  <line x1="520" y1="833" x2="540" y2="833" stroke="#4B5563" stroke-width="3"/>
+  <line x1="610" y1="833" x2="630" y2="833" stroke="#4B5563" stroke-width="3"/>
+  <line x1="485" y1="862" x2="485" y2="886" stroke="#4B5563" stroke-width="3"/>
+  <line x1="575" y1="862" x2="575" y2="886" stroke="#4B5563" stroke-width="3"/>
+  <line x1="610" y1="915" x2="630" y2="915" stroke="#4B5563" stroke-width="3"/>
+
+  <rect x="430" y="1030" width="340" height="690" rx="14" fill="#F4F7FB" stroke="#D6DEE8" filter="url(#softShadow)"/>
+  <rect x="430" y="1030" width="340" height="52" rx="14" fill="url(#cardAccent)"/>
+  <text x="450" y="1063" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="29" font-weight="700" fill="#1E3A5F">主要科学发现</text>
+
+  <circle cx="468" cy="1122" r="16" fill="#1E3A5F"/>
+  <text x="468" y="1128" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#FFFFFF">1</text>
+  <text x="494" y="1116" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#1A1A1A">势函数基准</text>
+  <text x="494" y="1146" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="19" fill="#4B5563">9种势函数中 MatterSim-v1 最接近 DFT 且无系统偏差</text>
+
+  <circle cx="468" cy="1232" r="16" fill="#0F7B6C"/>
+  <text x="468" y="1238" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#FFFFFF">2</text>
+  <text x="494" y="1226" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#1A1A1A">生成模型稳定性不足</text>
+  <text x="494" y="1256" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="19" fill="#4B5563">7种主流模型整体动力学稳定率仅 32.15%</text>
+
+  <circle cx="468" cy="1342" r="16" fill="#1E3A5F"/>
+  <text x="468" y="1348" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#FFFFFF">3</text>
+  <text x="494" y="1336" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#1A1A1A">不稳定物理起源清晰</text>
+  <text x="494" y="1366" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="19" fill="#4B5563">高电负性、低配位数、高化学复杂度显著相关</text>
+
+  <circle cx="468" cy="1452" r="16" fill="#0F7B6C"/>
+  <text x="468" y="1458" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#FFFFFF">4</text>
+  <text x="494" y="1446" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#1A1A1A">高可靠候选库</text>
+  <text x="494" y="1476" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="19" fill="#4B5563">筛选出 32,995 个全布里渊区稳定结构（-0.001 THz）</text>
+
+  <rect x="450" y="1528" width="300" height="170" rx="10" fill="#FFFFFF" stroke="#D6DEE8"/>
+  <text x="470" y="1560" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" fill="#4B5563">任务场景稳定率</text>
+  <rect x="470" y="1578" width="170" height="30" rx="6" fill="#1E3A5F" fill-opacity="0.10"/>
+  <text x="478" y="1600" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" fill="#1A1A1A">带隙约束生成</text>
+  <text x="735" y="1600" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="700" fill="#1E3A5F">41.0%</text>
+  <rect x="470" y="1624" width="170" height="30" rx="6" fill="#0F7B6C" fill-opacity="0.10"/>
+  <text x="478" y="1646" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" fill="#1A1A1A">空间群控制生成</text>
+  <text x="735" y="1646" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="700" fill="#0F7B6C">44.7%</text>
+
+  <!-- Right column -->
+  <rect x="800" y="290" width="340" height="940" rx="14" fill="#F4F7FB" stroke="#D6DEE8" filter="url(#softShadow)"/>
+  <rect x="800" y="290" width="340" height="52" rx="14" fill="url(#cardAccent)"/>
+  <text x="820" y="322" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="29" font-weight="700" fill="#1E3A5F">论文核心图示</text>
+  <image href="../images/PhononBench___p1_4.png" x="820" y="358" width="300" height="430" preserveAspectRatio="xMidYMid meet"/>
+  <image href="../images/PhononBench___p1_6.png" x="820" y="806" width="300" height="206" preserveAspectRatio="xMidYMid meet"/>
+  <image href="../images/PhononBench___p1_7.png" x="820" y="1030" width="300" height="180" preserveAspectRatio="xMidYMid meet"/>
+
+  <rect x="800" y="1250" width="340" height="470" rx="14" fill="#F4F7FB" stroke="#D6DEE8" filter="url(#softShadow)"/>
+  <rect x="800" y="1250" width="340" height="52" rx="14" fill="url(#cardAccent)"/>
+  <text x="820" y="1282" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="29" font-weight="700" fill="#1E3A5F">对比与价值</text>
+
+  <rect x="820" y="1320" width="94" height="250" rx="10" fill="#FFFFFF" stroke="#D6DEE8"/>
+  <text x="867" y="1352" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" fill="#4B5563">S.U.N.</text>
+  <rect x="838" y="1370" width="58" height="140" rx="6" fill="#C62828" fill-opacity="0.18"/>
+  <text x="867" y="1448" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="27" font-weight="700" fill="#C62828">32%</text>
+
+  <rect x="923" y="1320" width="94" height="250" rx="10" fill="#FFFFFF" stroke="#D6DEE8"/>
+  <text x="970" y="1352" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" fill="#4B5563">Best</text>
+  <rect x="941" y="1370" width="58" height="174" rx="6" fill="#0F7B6C" fill-opacity="0.20"/>
+  <text x="970" y="1464" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="27" font-weight="700" fill="#0F7B6C">45%</text>
+
+  <rect x="1026" y="1320" width="94" height="250" rx="10" fill="#FFFFFF" stroke="#D6DEE8"/>
+  <text x="1073" y="1352" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" fill="#4B5563">Strict</text>
+  <rect x="1044" y="1370" width="58" height="208" rx="6" fill="#1E3A5F" fill-opacity="0.20"/>
+  <text x="1073" y="1492" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="27" font-weight="700" fill="#1E3A5F">32,995</text>
+
+  <text x="820" y="1608" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="19" fill="#1A1A1A">• 构建“物理可实现”导向的生成模型评估标准</text>
+  <text x="820" y="1638" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="19" fill="#1A1A1A">• 打通 AI 生成与第一性原理验证的效率鸿沟</text>
+  <text x="820" y="1668" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="19" fill="#1A1A1A">• 为新材料发现提供高质量稳定结构候选库</text>
+
+  <rect x="0" y="1740" width="1200" height="60" fill="#1E3A5F"/>
+  <text x="60" y="1779" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" fill="#E8F1FA">Source: PhononBench paper &amp; platform data | URL: https://phononbench.cn</text>
+  <text x="1140" y="1779" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" fill="#E8F1FA">RUC Physics · 2026</text>
+</svg>
